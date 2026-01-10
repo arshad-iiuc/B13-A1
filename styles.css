@@ -214,4 +214,23 @@ body{
   margin-bottom: 16px;
 }
 
+     /*-------------------Ready to think section---------------------------*/
+.think {
+  padding: 68px 22px;
+  text-align: center;
+}
 
+.think p {
+  max-width: 640px;
+  margin: 0 auto 22px;
+  color: #555555;
+}
+
+.think-head {
+  font-size: 40px; /* ~2.5rem */
+}
+
+.think a {
+  margin-top: 2px;
+  margin-bottom: 12px;
+}
