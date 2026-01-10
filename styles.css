@@ -119,3 +119,53 @@ body{
   box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
  
 }
+
+/*-------------------------problem section---------------------------*/
+.prblms {
+  text-align: center;
+  padding: 60px 30px;
+}
+
+.sec-title {
+  margin-bottom: 50px;
+  max-width: 660px;
+  color: #555;
+  margin: 0 auto;
+}
+
+.prblms h2 {
+  margin-bottom: 12px;
+  font-size: 3rem;
+}
+
+.prblm-grid {
+  max-width: 1000px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  display: grid;
+  gap: 20px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 4px 10px;
+}
+
+.card-image {
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background-color: #f95556;
+  border-radius: 45%;
+  overflow: hidden;
+}
+
+.card h3 {
+  margin: 0 0;
+}
+
