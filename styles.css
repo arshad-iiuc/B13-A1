@@ -169,3 +169,49 @@ body{
   margin: 0 0;
 }
 
+
+
+
+/* -----------------------------------Solution--------------------------------- */
+.sln {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  background-color: #ffffff;
+  padding: 45px 24px 65px 110px;
+}
+#slntxt {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+}
+.sln-txt {
+  width: 74%;
+  margin-left: -90px;
+}
+.sln-txt h3 {
+  font-size: 15px;
+  color: #2fa861d5;
+}
+.sln p {
+  max-width: 730px;
+  margin: 0 auto 30px;
+  color: #6f6f6fe0;
+}
+.sln h3 {
+  margin: 12px 0 16px;
+  font-size: 46px; 
+  line-height: 1.05;
+}
+.sln ul {
+  list-style-type: none;
+  max-width: 640px;
+  font-weight: 600;
+}
+.sln li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+
