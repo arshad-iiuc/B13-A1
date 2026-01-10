@@ -227,10 +227,51 @@ body{
 }
 
 .think-head {
-  font-size: 40px; /* ~2.5rem */
+  font-size: 40px; 
 }
 
 .think a {
   margin-top: 2px;
   margin-bottom: 12px;
+}
+
+
+/* Footer---------------------------------------------------- */
+footer {
+    background: #001931;
+    color: #fff;
+    padding: 80px 40px 20px;
+    text-align: center;
+    font-size: 14px;
+}
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    flex-wrap: wrap; 
+}
+.social-section {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;  
+    font-size: 18px;
+}
+.logo-area img {
+    max-width: 300px;
+    height: auto;
+}
+.icons img {
+    width: 100px; 
+}
+copyright-note {
+    margin-top: 22px;
+    font-size: 13px;
+    color: #aaa;
+}
+
+.social-section h3{
+  margin-bottom: 0;
 }
